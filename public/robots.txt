@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Block private areas
+Disallow: /dashboard/
+Disallow: /workspace-dashboard
+Disallow: /sign-in
+Disallow: /sign-up
+Disallow: /forgot-password
+
+# Sitemap location (replace with your actual domain)
+Sitemap: https://then8nbd.com/sitemap.xml

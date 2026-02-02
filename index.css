@@ -1,0 +1,202 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+:root {
+  --color-bg: 255 255 255;
+  --color-surface: 255 255 255;
+  --color-surface-2: 245 245 247;
+  --color-surface-3: 235 236 240;
+  --color-border: 231 229 225;
+  --color-text-primary: 15 15 16;
+  --color-text-secondary: 108 106 102;
+  --color-text-muted: 150 150 160;
+}
+
+.theme-dark {
+  color-scheme: dark;
+  --color-bg: 10 12 18;
+  --color-surface: 19 22 30;
+  --color-surface-2: 26 30 40;
+  --color-surface-3: 33 38 50;
+  --color-border: 52 59 74;
+  --color-text-primary: 240 242 248;
+  --color-text-secondary: 178 186 200;
+  --color-text-muted: 134 142 156;
+}
+
+body {
+  margin: 0;
+  font-family: 'Noto Sans Bengali', 'Inter', sans-serif;
+  background-color: rgb(var(--color-bg));
+  color: rgb(var(--color-text-primary));
+}
+
+@media (max-width: 639px) {
+  .mobile-cta-safe {
+    padding-bottom: calc(env(safe-area-inset-bottom) + 96px);
+  }
+}
+
+@keyframes gentle-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+.animate-gentle-bounce {
+  animation: gentle-bounce 2.6s ease-in-out infinite;
+}
+
+.theme-dark .bg-white {
+  background-color: rgb(var(--color-surface));
+}
+
+.theme-dark .bg-white\/90 {
+  background-color: rgb(var(--color-surface) / 0.9);
+}
+
+.theme-dark .bg-white\/80 {
+  background-color: rgb(var(--color-surface) / 0.8);
+}
+
+.theme-dark .bg-white\/95 {
+  background-color: rgb(var(--color-surface) / 0.95);
+}
+
+.theme-dark .bg-white\/85 {
+  background-color: rgb(var(--color-surface) / 0.85);
+}
+
+.theme-dark .bg-white\/75 {
+  background-color: rgb(var(--color-surface) / 0.75);
+}
+
+.theme-dark .bg-white\/70 {
+  background-color: rgb(var(--color-surface) / 0.7);
+}
+
+.theme-dark .bg-gray-50 {
+  background-color: rgb(var(--color-surface-2));
+}
+
+.theme-dark .bg-gray-100 {
+  background-color: rgb(var(--color-surface-3));
+}
+
+.theme-dark .bg-gray-200 {
+  background-color: rgb(var(--color-surface-3));
+}
+
+.theme-dark .bg-\[\#F9F9F9\] {
+  background-color: rgb(var(--color-surface-2));
+}
+
+.theme-dark .bg-\[\#F3F1FF\] {
+  background-color: rgba(106, 70, 255, 0.2);
+}
+
+.theme-dark .bg-\[\#F3F0FF\] {
+  background-color: rgba(106, 70, 255, 0.18);
+}
+
+.theme-dark .bg-\[\#EDE9FF\] {
+  background-color: rgba(106, 70, 255, 0.26);
+}
+
+.theme-dark .text-text-primary {
+  color: rgb(var(--color-text-primary));
+}
+
+.theme-dark .text-text-secondary {
+  color: rgb(var(--color-text-secondary));
+}
+
+.theme-dark .text-gray-100 {
+  color: rgb(var(--color-surface-3));
+}
+
+.theme-dark .text-gray-400 {
+  color: rgb(var(--color-text-muted));
+}
+
+.theme-dark .text-gray-500 {
+  color: rgb(var(--color-text-secondary));
+}
+
+.theme-dark .text-gray-700 {
+  color: rgb(var(--color-text-secondary));
+}
+
+.theme-dark .text-gray-800 {
+  color: rgb(var(--color-text-primary));
+}
+
+.theme-dark .border-border {
+  border-color: rgb(var(--color-border));
+}
+
+.theme-dark .border-gray-50,
+.theme-dark .border-gray-100,
+.theme-dark .border-gray-100\/80,
+.theme-dark .border-gray-200,
+.theme-dark .border-gray-300,
+.theme-dark .border-\[\#ECEAE6\] {
+  border-color: rgb(var(--color-border));
+}
+
+.theme-dark .theme-toggle:hover {
+  background-color: rgb(var(--color-surface-2));
+}
+
+.theme-dark .dark-hover:hover {
+  background-color: rgb(var(--color-surface-2));
+}
+
+.theme-dark .hover\:bg-white:hover {
+  background-color: rgb(var(--color-surface));
+}
+
+.theme-dark .hover\:bg-white\/70:hover {
+  background-color: rgb(var(--color-surface) / 0.7);
+}
+
+.theme-dark .hover\:bg-white\/90:hover {
+  background-color: rgb(var(--color-surface) / 0.9);
+}
+
+.theme-dark .hover\:bg-gray-50:hover {
+  background-color: rgb(var(--color-surface-2));
+}
+
+.theme-dark .hover\:bg-\[\#F3F1FF\]:hover {
+  background-color: rgba(106, 70, 255, 0.2);
+}
+
+.theme-dark .hover\:bg-\[\#EDE9FF\]:hover {
+  background-color: rgba(106, 70, 255, 0.26);
+}
+
+.theme-dark .shadow-soft {
+  box-shadow: 0 18px 50px -10px rgba(0, 0, 0, 0.45);
+}
+
+.theme-dark .shadow-sm {
+  box-shadow: 0 6px 20px -10px rgba(0, 0, 0, 0.45);
+}
+
+.mask-text {
+  -webkit-text-security: disc;
+}
